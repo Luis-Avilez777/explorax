@@ -1,0 +1,106 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background-image: url('/img/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  color: black;
+}
+
+/* CONTACTO */
+.contacto {
+  background: #eee;
+  padding: 10px;
+}
+
+/* CATEGORÍAS */
+.categorias span {
+  margin: 10px;
+  font-weight: bold;
+}
+
+/* TARJETAS DESTINOS */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+}
+
+.card img {
+  width: 150px;
+}
+
+/* USUARIO EN DESTINOS */
+.usuario {
+  width: 200px;
+}
+
+.usuario img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+/* USUARIOS EN DESTINOS */
+.usuarios-destino {
+  display: flex;
+  gap: 15px;
+}
+
+.user {
+  text-align: center;
+  width: 100px;
+}
+
+.user img {
+  width: 50px;
+  border-radius: 50%;
+}
+
+.user p {
+  color: gold;
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.user small {
+  font-size: 12px;
+}
+
+/* ESTRELLAS */
+.estrellas {
+  color: gold;
+  font-size: 18px;
+}
+
+/* USUARIOS EN HOME */
+.usuarios {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.usuarios img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+/* BOTÓN REGRESAR */
+.back {
+  display: inline-block;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Destinos</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+<a href="/" class="back">⬅ Volver al inicio</a>
+
+<h1>Destinos 2026</h1>
+
+<div>
+  <% destinos.forEach(d => { %>
+    <div class="card">
+      
+      <!-- IMAGEN -->
+      <img src="<%= d.imagen %>">
+
+      <!-- INFO -->
+      <div>
+        <h3><%= d.nombre %></h3>
+        <p>Precio: $<%= d.precio %></p>
+      </div>
+
+      <!-- USUARIOS (CALIFICACIÓN REAL) -->
+      <div class="usuarios-destino">
+
+        <div class="user">
+          <img src="/img/user1.jpg">
+          <p>⭐⭐⭐⭐⭐</p>
+          <small>"Increíble experiencia"</small>
+        </div>
+
+        <div class="user">
+          <img src="/img/user2.jpg">
+          <p>⭐⭐⭐⭐☆</p>
+          <small>"Muy buen viaje"</small>
+        </div>
+
+        <div class="user">
+          <img src="/img/user3.jpg">
+          <p>⭐⭐⭐⭐⭐</p>
+          <small>"Lo recomiendo mucho"</small>
+        </div>
+
+      </div>
+
+    </div>
+  <% }) %>
+</div>
+
+</body>
+</html>

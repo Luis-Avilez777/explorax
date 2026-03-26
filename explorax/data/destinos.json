@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Torres del Paine",
+    "precio": "1200",
+    "dificultad": "Alta",
+    "imagen": "/img/torres.jpg"
+  },
+  {
+    "nombre": "Machu Picchu",
+    "precio": "900",
+    "dificultad": "Media",
+    "imagen": "/img/machu.jpg"
+  },
+  {
+    "nombre": "Amazonas",
+    "precio": "800",
+    "dificultad": "Alta",
+    "imagen": "/img/amazonas.jpg"
+  },
+  {
+    "nombre": "Cancún",
+    "precio": "600",
+    "dificultad": "Fácil",
+    "imagen": "/img/cancun.jpg"
+  }
+]

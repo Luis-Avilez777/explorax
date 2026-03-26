@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contacto</title>
+</head>
+<body>
+
+<h1>Planifica tu Viaje</h1>
+
+<form action="/reservar" method="POST">
+  <input type="text" name="nombre" placeholder="Nombre" required>
+  <input type="email" name="email" placeholder="Email" required>
+
+  <select name="destino">
+    <% destinos.forEach(d => { %>
+      <option><%= d.nombre %></option>
+    <% }) %>
+  </select>
+
+  <textarea name="mensaje"></textarea>
+
+  <button type="submit">Enviar</button>
+</form>
+
+<footer>
+  Instagram | Facebook | Twitter
+</footer>
+
+</body>
+</html>
